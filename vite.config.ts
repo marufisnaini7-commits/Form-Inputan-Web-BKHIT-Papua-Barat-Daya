@@ -5,6 +5,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/Form-Inputan-Web-BKHIT-Papua-Barat-Daya/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
